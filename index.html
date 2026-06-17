@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Learning Playground</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1 id="mainHeading">🎨 CSS Learning Playground</h1>
+    <p class="subtitle">
+        Learn CSS visually by interacting with examples.
+    </p>
+</header>
+
+<nav>
+    <button onclick="changeColor()">Change Colors</button>
+    <button onclick="changeFont()">Change Font</button>
+    <button onclick="toggleDisplay()">Toggle Display</button>
+</nav>
+
+<!-- SELECTORS -->
+<section class="card">
+    <h2>1. Selectors</h2>
+
+    <p>
+        Element Selector → All paragraphs become blue.
+    </p>
+
+    <p class="special">
+        Class Selector → Only this paragraph has yellow background.
+    </p>
+
+    <p id="unique">
+        ID Selector → Only this paragraph is red.
+    </p>
+</section>
+
+<!-- COLORS -->
+<section class="card">
+    <h2>2. Colors, Background & Fonts</h2>
+
+    <div id="colorBox">
+        Click "Change Colors" button
+    </div>
+</section>
+
+<!-- BOX MODEL -->
+<section class="card">
+    <h2>3. Box Model</h2>
+
+    <div class="box-model">
+        Content
+    </div>
+
+    <ul>
+        <li>Yellow = Content</li>
+        <li>Green = Padding</li>
+        <li>Black = Border</li>
+        <li>White Space = Margin</li>
+    </ul>
+</section>
+
+<!-- DISPLAY -->
+<section class="card">
+    <h2>4. Display Property</h2>
+
+    <div id="displayBox">
+        Hide / Show Me
+    </div>
+</section>
+
+<!-- FLEXBOX -->
+<section class="card">
+    <h2>5. Flexbox</h2>
+
+    <div class="flex-container">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+    </div>
+
+    <p>
+        Flexbox arranges items in a row.
+    </p>
+</section>
+
+<!-- GRID -->
+<section class="card">
+    <h2>6. CSS Grid</h2>
+
+    <div class="grid-container">
+        <div class="grid-item">A</div>
+        <div class="grid-item">B</div>
+        <div class="grid-item">C</div>
+        <div class="grid-item">D</div>
+        <div class="grid-item">E</div>
+        <div class="grid-item">F</div>
+    </div>
+
+    <p>
+        Grid arranges items into rows and columns.
+    </p>
+</section>
+
+<footer>
+    <p>Built for Learning CSS 🚀</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
