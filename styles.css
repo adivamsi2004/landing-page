@@ -1,0 +1,125 @@
+/* ELEMENT SELECTOR */
+p {
+    color: blue;
+}
+
+/* CLASS SELECTOR */
+.special {
+    background: yellow;
+    padding: 10px;
+}
+
+/* ID SELECTOR */
+#unique {
+    color: red;
+    font-weight: bold;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    text-align: center;
+    padding: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.card {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* COLORS SECTION */
+
+#colorBox {
+    background: royalblue;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* BOX MODEL */
+
+.box-model {
+    background: yellow;
+
+    padding: 40px;
+
+    border: 8px solid black;
+
+    margin: 40px;
+
+    text-align: center;
+}
+
+/* DISPLAY */
+
+#displayBox {
+    background: tomato;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* FLEXBOX */
+
+.flex-container {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+}
+
+.flex-item {
+    background: purple;
+    color: white;
+    width: 80px;
+    height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+}
+
+/* GRID */
+
+.grid-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+.grid-item {
+    background: seagreen;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
